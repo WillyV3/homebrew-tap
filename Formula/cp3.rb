@@ -5,21 +5,21 @@
 class Cp3 < Formula
   desc "Peer network for coding agents — one binary, embedded server, injects into live TUIs"
   homepage "https://github.com/WillyV3/cp3"
-  version "0.4.3"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.4.3/cp3_0.4.3_darwin_amd64.tar.gz"
-      sha256 "e4c8dce87de4127d02a1c422b60ee5fa7c9bd3a206effb2bd4937f3699f57bfb"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.5.0/cp3_0.5.0_darwin_amd64.tar.gz"
+      sha256 "56a7ef2fe77ea0550150a4e18b0ea1a72d46f3d8484e013c2680acccdd8895da"
 
       define_method(:install) do
         bin.install "cp3"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.4.3/cp3_0.4.3_darwin_arm64.tar.gz"
-      sha256 "b2cbacc417281f1025dd575e8aab156bd682ce879e5c77ea317e03c1ea19300c"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.5.0/cp3_0.5.0_darwin_arm64.tar.gz"
+      sha256 "1cb2ef5dc8b221660ad0c20a4d30d8203c537205b3a411becc3f531228d56bed"
 
       define_method(:install) do
         bin.install "cp3"
@@ -29,15 +29,15 @@ class Cp3 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.4.3/cp3_0.4.3_linux_amd64.tar.gz"
-      sha256 "cd77bd33526ad0884c27facf364c5adb9a137ffc213217d6277452498660fa38"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.5.0/cp3_0.5.0_linux_amd64.tar.gz"
+      sha256 "ef96309fe972361f195b185fa5aa6c740b1cd8208068f0c5046181d43e926d39"
       define_method(:install) do
         bin.install "cp3"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.4.3/cp3_0.4.3_linux_arm64.tar.gz"
-      sha256 "b2f98bfbdc82c05cb432853f470a1a8d35971b5cc382f89bd4ffcedd04829d43"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.5.0/cp3_0.5.0_linux_arm64.tar.gz"
+      sha256 "d9049638583031e74af7dfabb3ab3dffff633443d2c0c2efcb9bb0b1a08ab091"
       define_method(:install) do
         bin.install "cp3"
       end
@@ -47,7 +47,6 @@ class Cp3 < Formula
   def caveats
     <<~EOS
       Get started:  cp3 setup         (wires Claude Code MCP + statusline)
-                    cp3 setup --mod   (also installs the cp3 mod into Claude Code)
       Tip: `cp3 statusline` prints a live peers segment — append it to a
       custom statusline if you have one. `cp3 doctor` diagnoses anything.
     EOS
