@@ -5,21 +5,21 @@
 class Cp3 < Formula
   desc "Peer network for coding agents — one binary, embedded server, injects into live TUIs"
   homepage "https://github.com/WillyV3/cp3"
-  version "0.8.4"
+  version "0.8.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.8.4/cp3_0.8.4_darwin_amd64.tar.gz"
-      sha256 "781ab70fcd9172d57a68e348e9dfe8a28fbeaa79ce91db29b85661586ced93dc"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.8.5/cp3_0.8.5_darwin_amd64.tar.gz"
+      sha256 "114ca287647526df564abf2eb6792a63c9c74172c9025965286ce635e7ef1235"
 
       define_method(:install) do
         bin.install "cp3"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.8.4/cp3_0.8.4_darwin_arm64.tar.gz"
-      sha256 "69e59d481c1f54af9b5ee15b4e84d891f7d79ff6e1ec9744a99d511e9e9d7344"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.8.5/cp3_0.8.5_darwin_arm64.tar.gz"
+      sha256 "474ad96976d794020ef92ee6066e81e945f2a02d1c80ebc0e4cc23c4d41dfdfd"
 
       define_method(:install) do
         bin.install "cp3"
@@ -29,15 +29,15 @@ class Cp3 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.8.4/cp3_0.8.4_linux_amd64.tar.gz"
-      sha256 "53d5ff52f1c46ef2706422c2e1ffb4da6240b748d9add006bbf20d57c7593a1b"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.8.5/cp3_0.8.5_linux_amd64.tar.gz"
+      sha256 "a5331687c188b4c4423a80750b2aeea375a490b624582253f945eb4e2153ca82"
       define_method(:install) do
         bin.install "cp3"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/WillyV3/cp3/releases/download/v0.8.4/cp3_0.8.4_linux_arm64.tar.gz"
-      sha256 "8fe6ff92318937f6f622249f338145be06f4c884260e22b00ade4c9a9911cdf7"
+      url "https://github.com/WillyV3/cp3/releases/download/v0.8.5/cp3_0.8.5_linux_arm64.tar.gz"
+      sha256 "16259be712e762817ee524e6bbcc747ae39b992e019825717816c8ea9060c690"
       define_method(:install) do
         bin.install "cp3"
       end
